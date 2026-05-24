@@ -1,0 +1,5 @@
+# Stock partition images — too large for git + proprietary.
+# Users extract their own from stock firmware (see README).
+prebuilts/vendor.img
+prebuilts/product.img
+prebuilts/*.img
